@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Isabella</h1>
-<h3 align="center">Systems Engineering Undergraduate | Technology & Problem-Solving</h3>
+<h3 align="center">Software Engineering Undergraduate | Technology & Problem-Solving</h3>
  
 <p align="center">
   <em>Curious by nature, analytical by mindset, and always learning.</em>
@@ -9,7 +9,7 @@
  
 ## About Me
  
-I'm a Systems Engineering undergraduate interested in using technology to understand problems and build practical solutions. I enjoy exploring how software, data, and emerging technologies can address real-world needs.
+I'm a Software Engineering undergraduate interested in using technology to understand problems and build practical solutions. I enjoy exploring how software, data, and emerging technologies can address real-world needs.
  
 My interests include software development, databases, cloud computing, artificial intelligence, data analysis, and the Internet of Things (IoT). I approach new challenges with curiosity, analytical thinking, and attention to detail. I value understanding how and why a solution works, learning from experimentation, and improving the quality of what I build.
  
