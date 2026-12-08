@@ -108,7 +108,7 @@ I'm continuously developing my skills, exploring new tools, and looking for oppo
  
 ## GitHub Statistics
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=isabellacmi&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=isabellacmi&theme=github-dark-purple&hide_border=true" alt="GitHub contribution streak" />
 </p>
  
 ---
