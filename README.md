@@ -103,6 +103,7 @@ I'm continuously developing my skills, exploring new tools, and looking for oppo
  
 - **SmartPark IoT** — Academic project involving IoT concepts and integration with AWS and Alexa.
 - **SIAM** — Software project involving frontend and backend development.
+- **PadelCourt** — Personal Project involving frontend development.
  
 <!-- Add repository links to each project when you are ready to feature them. -->
  
