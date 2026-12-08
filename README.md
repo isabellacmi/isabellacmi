@@ -107,12 +107,6 @@ I'm continuously developing my skills, exploring new tools, and looking for oppo
 <!-- Add repository links to each project when you are ready to feature them. -->
  
 ## GitHub Statistics
- 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/isabellacmi?style=flat&logo=github&logoColor=white&color=181717" alt="GitHub followers" />
-  <img src="https://img.shields.io/github/stars/isabellacmi/isabellacmi?style=flat&logo=github&logoColor=white&color=181717" alt="Profile repository stars" />
-</p>
- 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=isabellacmi&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
 </p>
