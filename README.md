@@ -60,9 +60,9 @@ I also believe good engineering goes beyond technical knowledge — **communicat
 
 | ⋆｡°✩ Core Engineering | ⋆｡°✩ Data, Cloud & Emerging Tech |
 | :--- | :--- |
-| 🎀 Software Engineering & Development | 🌷 Artificial Intelligence & Data Analysis |
-| 🎀 Databases & Data Management | 🌷 Cloud Computing |
-| 🎀 Software Quality Assurance | 🌷 Internet of Things (IoT) |
+| Software Engineering & Development | Artificial Intelligence & Data Analysis |
+| Databases & Data Management | Cloud Computing |
+| Software Quality Assurance | Internet of Things (IoT) |
 
 ---
 
@@ -151,9 +151,9 @@ I also believe good engineering goes beyond technical knowledge — **communicat
 
 | Project | Description | Focus |
 | :--- | :--- | :--- |
-| 🌷 **SmartPark IoT** | Academic project involving IoT concepts and integration with AWS and Alexa. | `IoT` `AWS` `Alexa` |
-| 🌷 **SIAM** | Software project involving frontend and backend development. | `Full-Stack` |
-| 🌷 **PadelCourt** | Personal project involving frontend development. | `Frontend` |
+| **SmartPark IoT** | Academic project involving IoT concepts and integration with AWS and Alexa. | `IoT` `AWS` `Alexa` |
+| **SIAM** | Software project involving frontend and backend development. | `Full-Stack` |
+| **PadelCourt** | Personal project involving frontend development. | `Frontend` |
 
 <!-- Cuando quieras enlazar tus repositorios, reemplaza el nombre por [Nombre](https://github.com/isabellacmi/repo) -->
 
