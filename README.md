@@ -208,7 +208,7 @@ I also believe good engineering goes beyond technical knowledge — **communicat
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:5C374C,100:B56576&height=90&section=footer" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F7D6E0,100:F4C2D7&height=90&section=footer" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:5C374C%2C100:B56576&height=90&section=footer" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F7D6E0%2C100:F4C2D7&height=90&section=footer" />
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F7D6E0,100:F4C2D7&height=90&section=footer" alt="Footer wave" />
 </picture>
