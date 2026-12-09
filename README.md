@@ -162,26 +162,29 @@ I also believe good engineering goes beyond technical knowledge — **communicat
 ## ୨୧ GitHub Analytics & Graphs
 
 <p align="center">
-  <!-- Gráfica de actividad (adaptativa Light / Dark) -->
+## ୨୧ GitHub Analytics & Graphs
+
+<p align="center">
+  <!-- Mapa de contribuciones en tonos rosa (adaptativo Light / Dark) -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=isabellacmi&bg_color=161116&color=F5E6EC&line=F4ACB7&point=FFCAD4&area=true&area_color=3B1F2E&title_color=F4ACB7&hide_border=false&custom_title=Isabella%27s%20Contribution%20Graph" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=isabellacmi&bg_color=FFF5F8&color=5C374C&line=B56576&point=E5989B&area=true&area_color=F7D6E0&title_color=B56576&hide_border=false&custom_title=Isabella%27s%20Contribution%20Graph" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=isabellacmi&bg_color=FFF5F8&color=5C374C&line=B56576&point=E5989B&area=true&area_color=F7D6E0&title_color=B56576&hide_border=false&custom_title=Isabella%27s%20Contribution%20Graph" alt="GitHub Activity Graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.rshah.org/F4ACB7/isabellacmi" />
+    <source media="(prefers-color-scheme: light)" srcset="https://ghchart.rshah.org/B56576/isabellacmi" />
+    <img src="https://ghchart.rshah.org/B56576/isabellacmi" alt="Isabella's GitHub Contribution Chart" />
   </picture>
 </p>
 
 <p align="center">
   <!-- Estadísticas generales (adaptativa Light / Dark) -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=isabellacmi&show_icons=true&bg_color=161116&title_color=F4ACB7&text_color=F5E6EC&icon_color=FFCAD4&border_color=4A2C3B&border_radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=isabellacmi&show_icons=true&bg_color=FFF5F8&title_color=B56576&text_color=5C374C&icon_color=E5989B&border_color=F4C2D7&border_radius=12" />
-    <img height="185" src="https://github-readme-stats.vercel.app/api?username=isabellacmi&show_icons=true&bg_color=FFF5F8&title_color=B56576&text_color=5C374C&icon_color=E5989B&border_color=F4C2D7&border_radius=12" alt="Isabella's GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=isabellacmi&show_icons=true&bg_color=161116&title_color=F4ACB7&text_color=F5E6EC&icon_color=FFCAD4&border_color=4A2C3B&border_radius=12" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api?username=isabellacmi&show_icons=true&bg_color=FFF5F8&title_color=B56576&text_color=5C374C&icon_color=E5989B&border_color=F4C2D7&border_radius=12" />
+    <img height="185" src="https://github-readme-stats.shion.dev/api?username=isabellacmi&show_icons=true&bg_color=FFF5F8&title_color=B56576&text_color=5C374C&icon_color=E5989B&border_color=F4C2D7&border_radius=12" alt="Isabella's GitHub Stats" />
   </picture>
   <!-- Gráfica de dona de lenguajes (adaptativa Light / Dark) -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=isabellacmi&layout=donut&bg_color=161116&title_color=F4ACB7&text_color=F5E6EC&border_color=4A2C3B&border_radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=isabellacmi&layout=donut&bg_color=FFF5F8&title_color=B56576&text_color=5C374C&border_color=F4C2D7&border_radius=12" />
-    <img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=isabellacmi&layout=donut&bg_color=FFF5F8&title_color=B56576&text_color=5C374C&border_color=F4C2D7&border_radius=12" alt="Top Languages Donut Chart" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=isabellacmi&layout=donut&bg_color=161116&title_color=F4ACB7&text_color=F5E6EC&border_color=4A2C3B&border_radius=12" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=isabellacmi&layout=donut&bg_color=FFF5F8&title_color=B56576&text_color=5C374C&border_color=F4C2D7&border_radius=12" />
+    <img height="185" src="https://github-readme-stats.shion.dev/api/top-langs/?username=isabellacmi&layout=donut&bg_color=FFF5F8&title_color=B56576&text_color=5C374C&border_color=F4C2D7&border_radius=12" alt="Top Languages Donut Chart" />
   </picture>
 </p>
 
