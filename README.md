@@ -14,9 +14,9 @@
   </p>
 
   <p>
-    🎀 <b>Focus:</b> Software Dev · Databases · AI &amp; Data · Cloud · IoT · QA<br />
-    🦢 <b>Mindset:</b> Curious by nature, analytical by mindset, and always learning<br />
-    🩰 <b>Values:</b> Clean solutions, experimentation, communication &amp; teamwork
+     <b>Focus:</b> Software Dev · Databases · AI &amp; Data · Cloud · IoT · QA<br />
+     <b>Mindset:</b> Curious by nature, analytical by mindset, and always learning<br />
+     <b>Values:</b> Clean solutions, experimentation, communication &amp; teamwork
   </p>
 
   <!-- Fila minimalista coquette (reemplaza el contador anterior) -->
