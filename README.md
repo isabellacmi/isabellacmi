@@ -162,9 +162,6 @@ I also believe good engineering goes beyond technical knowledge — **communicat
 ## ୨୧ GitHub Analytics & Graphs
 
 <p align="center">
-## ୨୧ GitHub Analytics & Graphs
-
-<p align="center">
   <!-- Mapa de contribuciones en tonos rosa (adaptativo Light / Dark) -->
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.rshah.org/F4ACB7/isabellacmi" />
