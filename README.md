@@ -1,5 +1,5 @@
 <!-- 🎀 HERO SECTION: Pixel-art a la izquierda + presentación a la derecha -->
-<img align="left" width="235" src="./assets/coquette_pixel_avatar.png" alt="Isabella coquette pixel art desk" />
+<img align="left" width="235" src="./coquette_pixel_avatar.png" alt="Isabella coquette pixel art desk" />
 
 <div align="center">
   <br />
