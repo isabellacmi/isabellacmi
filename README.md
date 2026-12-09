@@ -37,8 +37,8 @@
 <p align="center">
   <a href="https://skillicons.dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp,cs,java,js,ts,py,php,r,ruby,swift,kotlin,html,angular,dotnet,mysql,postgres,mongodb,sqlite,dynamodb,firebase,supabase,aws,azure,docker,vercel,git,github,githubactions,powershell,pytorch,cypress,jest,postman,ps,notion&theme=dark&perline=12" />
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cpp,cs,java,js,ts,py,php,r,ruby,swift,kotlin,html,angular,dotnet,mysql,postgres,mongodb,sqlite,dynamodb,firebase,supabase,aws,azure,docker,vercel,git,github,githubactions,powershell,pytorch,cypress,jest,postman,ps,notion&theme=light&perline=12" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp%2Ccs%2Cjava%2Cjs%2Cts%2Cpy%2Cphp%2Cr%2Cruby%2Cswift%2Ckotlin%2Chtml%2Cangular%2Cdotnet%2Cmysql%2Cpostgres%2Cmongodb%2Csqlite%2Cdynamodb%2Cfirebase%2Csupabase%2Caws%2Cazure%2Cdocker%2Cvercel%2Cgit%2Cgithub%2Cgithubactions%2Cpowershell%2Cpytorch%2Ccypress%2Cjest%2Cpostman%2Cps%2Cnotion&theme=dark&perline=12" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cpp%2Ccs%2Cjava%2Cjs%2Cts%2Cpy%2Cphp%2Cr%2Cruby%2Cswift%2Ckotlin%2Chtml%2Cangular%2Cdotnet%2Cmysql%2Cpostgres%2Cmongodb%2Csqlite%2Cdynamodb%2Cfirebase%2Csupabase%2Caws%2Cazure%2Cdocker%2Cvercel%2Cgit%2Cgithub%2Cgithubactions%2Cpowershell%2Cpytorch%2Ccypress%2Cjest%2Cpostman%2Cps%2Cnotion&theme=light&perline=12" />
       <img src="https://skillicons.dev/icons?i=cpp,cs,java,js,ts,py,php,r,ruby,swift,kotlin,html,angular,dotnet,mysql,postgres,mongodb,sqlite,dynamodb,firebase,supabase,aws,azure,docker,vercel,git,github,githubactions,powershell,pytorch,cypress,jest,postman,ps,notion&theme=light&perline=12" alt="Tech Stack Icons" />
     </picture>
   </a>
