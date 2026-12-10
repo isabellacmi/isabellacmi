@@ -46,7 +46,7 @@
 
 <br />
 
-## ୨୧ About Me
+## About Me
 
 I'm a **Software Engineering undergraduate** interested in using technology to understand problems and build practical solutions. I enjoy exploring how software, data, and emerging technologies can address real-world needs.
 
@@ -56,7 +56,7 @@ I also believe good engineering goes beyond technical knowledge — **communicat
 
 ---
 
-## ୨୧ Areas of Interest
+## Areas of Interest
 
 | ⋆｡°✩ Core Engineering | ⋆｡°✩ Data, Cloud & Emerging Tech |
 | :--- | :--- |
@@ -66,10 +66,10 @@ I also believe good engineering goes beyond technical knowledge — **communicat
 
 ---
 
-## ୨୧ Full Tech Stack
+## Full Tech Stack
 
 <details>
-<summary><b>🎀 Click to view my complete categorized stack &amp; tools</b></summary>
+<summary><b>Click to view my complete categorized stack &amp; tools</b></summary>
 <br />
 
 **Programming Languages**
@@ -147,7 +147,7 @@ I also believe good engineering goes beyond technical knowledge — **communicat
 
 ---
 
-## ୨୧ Featured Projects
+## Featured Projects
 
 | Project | Description | Focus |
 | :--- | :--- | :--- |
@@ -159,7 +159,7 @@ I also believe good engineering goes beyond technical knowledge — **communicat
 
 ---
 
-## ୨୧ GitHub Analytics & Graphs
+## GitHub Analytics & Graphs
 
 <p align="center">
   <!-- Mapa de contribuciones en tonos rosa (adaptativo Light / Dark) -->
